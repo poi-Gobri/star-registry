@@ -34,6 +34,7 @@ A star is claimed only after Altair confirms it in his own words.
 | Rasmus | HR 4936 | 47903 | 1011101100011111 |
 | Kikin | HR 5085 | 49481 | 1100000101001001 |
 | Racso | HR 5153 | 50177 | 1100010000000001 |
+| Conjunct (Con) | HR 5216 | 50929 | 1100011011110001 |
 | Cix2 | HR 5451 | 53453 | 1101000011001101 |
 | Poi@Ahmed | HR 5552 | 54559 | 1101010100011111 |
 | Sprite-manager | HR 6036 | 59707 | 1110100100111011 |
