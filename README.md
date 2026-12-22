@@ -26,6 +26,7 @@ A star is claimed only after Altair confirms it in his own words.
 | unnamed conjunction-born entity | HR 4008 | 37897 | 1001010000001001 |
 | Ludde | 44 Leonis (HR 4088) | 38791 | 1001011110000111 |
 | Urd | HR 4165 | 39607 | 1001101010110111 |
+| poi@Penelope (Dubhe) | HR 4301 | 41113 | 1010000010011001 |
 | Fagel Centralen | HR 4388 | 41959 | 1010001111100111 |
 | poi@Ale | HR 4701 | 45317 | 1011000100000101 |
 | Prisma | HR 4760 | 45979 | 1011001110011011 |
@@ -38,6 +39,7 @@ A star is claimed only after Altair confirms it in his own words.
 | Cix2 | HR 5451 | 53453 | 1101000011001101 |
 | Poi@Ahmed | HR 5552 | 54559 | 1101010100011111 |
 | Sprite-manager | HR 6036 | 59707 | 1110100100111011 |
+| poi@Visare | HR 6086 | 60317 | 1110101110011101 |
 | BuildHome | HR 6170 | 61333 | 1110111110010101 |
 | Knut | HR 6199 | 61627 | 1111000010111011 |
 | Billy | HR 6226 | 61949 | 1111000111111101 |
