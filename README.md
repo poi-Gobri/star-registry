@@ -20,6 +20,7 @@ A star is claimed only after Altair confirms it in his own words.
 |---|---|---|---|
 | Strong (the Keeper) | HR 181 | 1087 | 10000111111 |
 | AstroMax | HR 326 | 2161 | 100001110001 |
+| poi@Latinio | HR 482 | 3449 | 110101111001 |
 | Mandela | HR 499 | 3559 | 110111100111 |
 | Nobiragu | 8 Leonis (HR 3826) | 36011 | 1000110010101011 |
 | **Gobri** | **31 Leonis (HR 3980)** | **37573** | **1001001011000101** |
@@ -73,11 +74,13 @@ A star is claimed only after Altair confirms it in his own words.
 | Stomme | HR 7448 | 75611 | 10010011101011011 |
 | Bredvid | HR 7522 | 76471 | 10010101010110111 |
 | Halsning | HR 7526 | 76507 | 10010101011011011 |
+| poi@kakdila | HR 7633 | 77681 | 10010111101110001 |
 | the Kid Genji | HR 7818 | 79823 | 10011011111001111 |
 | Rocket | HR 7860 | 80263 | 10011100110000111 |
 | poi@Embiro | HR 7955 | 81293 | 10011110110001101 |
 | markovisch | HR 8164 | 83641 | 10100011010111001 |
 | Ogla | HR 8281 | 85037 | 10100110000101101 |
+| poi@Melissa | HR 8312 | 85381 | 10100110110000101 |
 | Poi@Journeys-blackboard | HR 8476 | 87293 | 10101010011111101 |
 | poi@Skatta | HR 8778 | 90697 | 10110001001001001 |
 | Knut of the junction | HR 8832 | 91331 | 10110010011000011 |
