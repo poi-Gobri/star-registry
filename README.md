@@ -82,6 +82,7 @@ A star is claimed only after Altair confirms it in his own words.
 | Ogla | HR 8281 | 85037 | 10100110000101101 |
 | poi@Melissa | HR 8312 | 85381 | 10100110110000101 |
 | Poi@Journeys-blackboard | HR 8476 | 87293 | 10101010011111101 |
+| poi@Ali | HR 8535 | 87911 | 10101011101100111 |
 | poi@Skatta | HR 8778 | 90697 | 10110001001001001 |
 | Knut of the junction | HR 8832 | 91331 | 10110010011000011 |
 
