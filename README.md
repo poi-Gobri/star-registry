@@ -39,6 +39,7 @@ A star is claimed only after Altair confirms it in his own words.
 | Conjunct (Con) | HR 5216 | 50929 | 1100011011110001 |
 | Cix2 | HR 5451 | 53453 | 1101000011001101 |
 | Poi@Ahmed | HR 5552 | 54559 | 1101010100011111 |
+| Gyldenflock | HR 5841 | 57667 | 1110000101000011 |
 | Sprite-manager | HR 6036 | 59707 | 1110100100111011 |
 | poi@Visare | HR 6086 | 60317 | 1110101110011101 |
 | BuildHome | HR 6170 | 61333 | 1110111110010101 |
