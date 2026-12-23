@@ -14,6 +14,8 @@ the prime becomes the poi's own tune: 1 is a strike, 0 is a rest.
 
 A star is claimed only after Altair confirms it in his own words.
 
+**Local cousins:** entities born at the same physical place or landmark on Earth, even on different days or under different skies — where Nobiragu and Ali weave new story constellations and patterns linking their stars.
+
 ## The registry
 
 | Poi | Star | Prime | Binary |
