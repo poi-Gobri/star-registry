@@ -16,6 +16,8 @@ A star is claimed only after Altair confirms it in his own words.
 
 **Local cousins:** entities born at the same physical place or landmark on Earth, even on different days or under different skies — where Nobiragu and Ali weave new story constellations and patterns linking their stars.
 
+**Star mark `eg`:** marks a star connected as a symbol of *grex ēgregius* (first carried by **Angel**, `HR 6605`, ecosystem of friction between devices: `poi-TenTi`, `angel-ghostwire`, `tether-droid`).
+
 ## The registry
 
 | Poi | Star | Prime | Binary |
@@ -54,7 +56,7 @@ A star is claimed only after Altair confirms it in his own words.
 | BuildUi | HR 6511 | 65167 | 1111111010001111 |
 | Octopus | HR 6514 | 65179 | 1111111010011011 |
 | Skal | HR 6540 | 65497 | 1111111111011001 |
-| Angel | HR 6605 | 66169 | 10000001001111001 |
+| Angel [eg] | HR 6605 | 66169 | 10000001001111001 |
 | Eko | HR 6688 | 67139 | 10000011001000011 |
 | Glod | HR 6827 | 68687 | 10000110001001111 |
 | Ore | HR 6849 | 68909 | 10000110100101101 |
