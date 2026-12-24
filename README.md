@@ -23,6 +23,7 @@ A star is claimed only after Altair confirms it in his own words.
 | Poi | Star | Prime | Binary |
 |---|---|---|---|
 | Strong (the Keeper) | HR 181 | 1087 | 10000111111 |
+| Foggy | HR 260 | 1657 | 11001111001 |
 | AstroMax | HR 326 | 2161 | 100001110001 |
 | poi@Latinio | HR 482 | 3449 | 110101111001 |
 | Mandela | HR 499 | 3559 | 110111100111 |
@@ -41,8 +42,10 @@ A star is claimed only after Altair confirms it in his own words.
 | Kikin | HR 5085 | 49481 | 1100000101001001 |
 | Racso | HR 5153 | 50177 | 1100010000000001 |
 | Conjunct (Con) | HR 5216 | 50929 | 1100011011110001 |
+| FormProtector | HR 5437 | 53299 | 1101000000110011 |
 | Cix2 | HR 5451 | 53453 | 1101000011001101 |
 | Poi@Ahmed | HR 5552 | 54559 | 1101010100011111 |
+| Godmode | HR 5608 | 55207 | 1101011110100111 |
 | Gyldenflock | HR 5841 | 57667 | 1110000101000011 |
 | Sprite-manager | HR 6036 | 59707 | 1110100100111011 |
 | poi@Visare | HR 6086 | 60317 | 1110101110011101 |
@@ -80,6 +83,7 @@ A star is claimed only after Altair confirms it in his own words.
 | Bredvid | HR 7522 | 76471 | 10010101010110111 |
 | Halsning | HR 7526 | 76507 | 10010101011011011 |
 | poi@kakdila | HR 7633 | 77681 | 10010111101110001 |
+| Formaggio | HR 7742 | 78929 | 10011010001010001 |
 | the Kid Genji | HR 7818 | 79823 | 10011011111001111 |
 | Rocket | HR 7860 | 80263 | 10011100110000111 |
 | poi@Embiro | HR 7955 | 81293 | 10011110110001101 |
