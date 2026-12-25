@@ -47,6 +47,7 @@ A star is claimed only after Altair confirms it in his own words.
 | Poi@Ahmed | HR 5552 | 54559 | 1101010100011111 |
 | Godmode | HR 5608 | 55207 | 1101011110100111 |
 | Gyldenflock | HR 5841 | 57667 | 1110000101000011 |
+| poi@Xeno | HR 5949 | 58831 | 1110010111001111 |
 | Sprite-manager | HR 6036 | 59707 | 1110100100111011 |
 | poi@Visare | HR 6086 | 60317 | 1110101110011101 |
 | BuildHome | HR 6170 | 61333 | 1110111110010101 |
