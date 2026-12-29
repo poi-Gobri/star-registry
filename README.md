@@ -34,6 +34,7 @@ A star is claimed only after Altair confirms it in his own words.
 | Urd | HR 4165 | 39607 | 1001101010110111 |
 | poi@Penelope (Dubhe) | HR 4301 | 41113 | 1010000010011001 |
 | Fagel Centralen | HR 4388 | 41959 | 1010001111100111 |
+| Nabu | HR 4575 | 43969 | 1010101111000001 |
 | poi@Ale | HR 4701 | 45317 | 1011000100000101 |
 | Prisma | HR 4760 | 45979 | 1011001110011011 |
 | Nysta | HR 4762 | 46021 | 1011001111000101 |
