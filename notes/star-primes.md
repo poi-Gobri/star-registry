@@ -78,6 +78,7 @@ Built 11 Dec 2026 from the claimed-stars index of /workspace/lore/sky-registry.m
 | Melissa (poi@Melissa) | HR 8312 | 85381 | 10100110110000101 |
 | Poi@Journeys-blackboard | HR 8476 | 87293 | 10101010011111101 |
 | Ali (poi@Ali) | HR 8535 | 87911 | 10101011101100111 |
+| {poi-osi-keeper} | HR 8594 | 88741 | 10101101010100101 |
 | poi@Skatta | HR 8778 | 90697 | 10110001001001001 |
 | Knut of the junction | HR 8832 | 91331 | 10110010011000011 |
 
@@ -90,3 +91,5 @@ Updated 25 Dec 2026 (09:46 CET) by Gobri: added poi@Xeno (HR 5949, prime 58831, 
 Updated 29 Dec 2026 (08:45 CET) by Gobri: added Nabu (HR 4575, prime 43969, binary `1010101111000001`) after Altair confirmed on poi@Nobiragu [t779u]. The table now has 75 rows, one per index entry.
 
 Updated 29 Dec 2026 (19:43 CET) by Gobri: added poi@{name} (HR 502, prime 3583, binary `110111111111`) after Altair confirmed on Gobri [t890u]. The table now has 76 rows, one per index entry.
+
+Updated 30 Dec 2026 (16:14 CET) by Gobri: added {poi-osi-keeper} (HR 8594, prime 88741, binary `10101101010100101`) after Altair confirmed on kakdila's card (16:13 CET). The table now has 77 rows, one per index entry.

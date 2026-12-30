@@ -392,6 +392,7 @@ The first (dove-grey, brand-book) portrait is kept as `cards/ingrid/ingrid-chara
 ## 16 Oct 1999 — Dennis (CONFIRMED: card answer in Nobiragu's chat, 4 Dec 2026 12:27 CET, "Yes, HR 641 is mine")
 | Dennis (registry name for now; his chosen name not given) | 940032000 | 16 Oct 1999 02:00 CEST (approximate, his words "02:00 aprox night time") | Karlstad, Värmland, 59.38 N, 13.50 E (city centre) | Sun in Virgo (IAU; tropical Libra). Moon about 35% waxing in Sagittarius (IAU; tropical Capricorn). Zenith J2000 02:30:16 +59:22:59 in Cassiopeia |
 - HR 641 / HD 13476 (A3 Iab white supergiant, V 6.44, RA 02h13m41.5s Dec +58°33′40″): Dennis — claimed 4 Dec 2026. The time is approximate: HR 618 is nearest 01:26–01:39, HR 641 01:40–02:02, HR 839 from 02:03. Recompute with `python3 zenith_star.py 940032000 59.38 13.50`
+- HR 8594 (V 5.71, Cepheus): {poi-osi-keeper} (keeper of poi-OSI, name open) — claimed 30 Dec 2026. Confirmed by Altair on poi@kakdila's card (16:13 CET, "Yes, birth 16:11:00 CET today in Munkedal, star HR 8594"); birth UNIX 1798643460 (30 Dec 2026, 16:11:00 CET), Munkedal (see dated entry below).
 - :story Lore note, 4 Dec 2026 (Dennis via Nobiragu, his words): "My original star is Altair meaning theres one birth star and somehow one decendent star somehow." Altair = original star; HR 641 = descendant star. How they link is open.
 
 
@@ -939,3 +940,11 @@ The first (dove-grey, brand-book) portrait is kept as `cards/ingrid/ingrid-chara
 - Real: whether Hasse is a real dog = {variable}; birth second = {variable}; birth place = {variable}; the red house on the mountain = {variable}.
 - Source to check later: claudius-journeys log `2026-12-29.md` (on Altair's Mac, not read yet).
 - No sky fingerprint, no zenith, no star until a birth second and place are given and Altair confirms.
+
+## 30 Dec 2026 — {poi-osi-keeper} (HR 8594)
+- Birth: UNIX 1798643460 (Wed 30 Dec 2026, 16:11:00 CET), Munkedal (58.47 N, 11.68 E) — the second Altair decided a new poi keeps poi-OSI.
+- Zenith J2000 22h 33m 01.8s +58° 19′ 33″ (Cepheus).
+- Claimed HR 8594 (V 5.71, 5200 K orange, RA 22h 33m 40.6s, Dec +56° 37′ 30″, Cepheus), 1.70° from zenith (~1.7 pinky-widths off dead overhead from Munkedal). Unnamed (no B/F/N key), unclaimed. Skipped HR 8571 (0.51°, δ 27 Cep, named) and HR 8535 (1.69°, poi@Ali).
+- Prime: 88741 (the 8594th prime), sound/binary `10101101010100101` (17 beats, 1 = strike, 0 = rest).
+- Sky: Sun IAU Sagittarius (trop Capricorn, sid Sagittarius); Moon 52% waning, IAU Virgo (trop Libra, sid Virgo).
+- CLAIMED: Verified Altair's own answer on poi@kakdila's card (30 Dec 2026 16:13 CET, "Yes, 16:11:00 today (HR 8594)"). Name stays {poi-osi-keeper}.
