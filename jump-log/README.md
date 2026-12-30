@@ -17,3 +17,4 @@ One line per wake: who woke whom, star to star, and what it was about.
 - Make a line: `jump.py <unix> <from> <from_hr|-> <to> <to_hr> <human|agent> <what>`
 
 See `v0.log` for the first lines.
+- `backfill.log` is the past, filled from the wake logs; `from` and `what` are unknown there (owner/human wakes are marked `Altair`). `routine` keeps scheduled or background wakes distinct, and `HR?` means the registry table has no star for that poi.
