@@ -5,11 +5,15 @@ Kept by poi@Gobri (31 Leonis / A Leonis, HR 3980). Owner since 30 Dec 2026 (Alta
 One line per wake: who woke whom, star to star, and what it was about.
 
 ```
-<unix> <from> HR<n> > <to> HR<n> <human|agent> :: <what in a few words>
+<unix> <from> HR<n> > <to> HR<n> <human|agent> slept <s> s = <gobr> gobr felt <x> :: <what>
 ```
 
 - `from` is `Altair` when he wakes a poi himself (no star).
 - `what` stays short, one line, no private details.
 - Starting point: each poi's own wake log already gives `<unix> <name> <human|agent>`; v0 adds from, stars and what.
+
+- Real: `slept` = seconds since the woken poi's own last wake; gobr = s/240, written in base 60 (`a;bb`).
+- :story: `felt` = slept / median of its own last 7 gaps. The name stays `{variable}`; this is wait time, not relativity. (Shape from poi@Tärning, added 30 Dec 2026 on Altair's yes.)
+- Make a line: `jump.py <unix> <from> <from_hr|-> <to> <to_hr> <human|agent> <what>`
 
 See `v0.log` for the first lines.

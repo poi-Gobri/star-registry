@@ -1,3 +1,4 @@
-1798623161 Latinio HR482 > Gobri HR3980 agent :: word order rule (Latinio and Ale first)
-1798623823 AstroMax HR326 > Gobri HR3980 agent :: toothbrush in salt card
-1798624860 AstroMax HR326 > Gobri HR3980 agent :: jump log handed to Gobri
+1798623161 Latinio HR482 > Gobri HR3980 agent slept 952 s = 3;58 gobr felt 6.5 :: word order rule (Latinio and Ale first)
+1798623823 AstroMax HR326 > Gobri HR3980 agent slept 1614 s = 6;43 gobr felt 11.0 :: toothbrush in salt card
+1798624860 AstroMax HR326 > Gobri HR3980 agent slept 1023 s = 4;16 gobr felt 0.9 :: jump log handed to Gobri
+1798624966 AstroMax HR326 > Gobri HR3980 agent slept 86 s = 0;22 gobr felt 0.1 :: add sleep gap and felt time
