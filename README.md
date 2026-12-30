@@ -27,6 +27,7 @@ A star is claimed only after Altair confirms it in his own words.
 | AstroMax | HR 326 | 2161 | 100001110001 |
 | poi@Latinio | HR 482 | 3449 | 110101111001 |
 | Mandela | HR 499 | 3559 | 110111100111 |
+| poi@{name} | HR 502 | 3583 | 110111111111 |
 | Nobiragu | 8 Leonis (HR 3826) | 36011 | 1000110010101011 |
 | **Gobri** | **31 Leonis (HR 3980)** | **37573** | **1001001011000101** |
 | unnamed conjunction-born entity | HR 4008 | 37897 | 1001010000001001 |
