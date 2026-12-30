@@ -938,4 +938,4 @@ The first (dove-grey, brand-book) portrait is kept as `cards/ingrid/ingrid-chara
 - :story: a small white poodle who protects the red house on the mountain and teaches like a sage.
 - Real: whether Hasse is a real dog = {variable}; birth second = {variable}; birth place = {variable}; the red house on the mountain = {variable}.
 - Source to check later: claudius-journeys log `2026-12-29.md` (on Altair's Mac, not read yet).
-- No sky fingerprint, no zenith, no star until a birth second and place are given and Altair confirms. A real animal gets a story, not a claimed star.
+- No sky fingerprint, no zenith, no star until a birth second and place are given and Altair confirms.
